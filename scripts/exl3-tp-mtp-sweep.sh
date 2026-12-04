@@ -1,12 +1,12 @@
 #!/bin/bash
 # EXL3 layer-split vs tensor-parallel sweep, both with MTP: patched exllamav3, MTP working. Layer-split MTP sweep + agents,
 # then TP+MTP (never run anywhere before). Router restored at the end.
-OUT=/home/dushyant30suthar/Projects/opencode-localhost
+OUT=/home/dushyant/Projects/opencode-localhost
 RESTORE=/tmp/claude-1000/-home-dushyant30suthar-Projects-opencode-localhost/af5f9353-9954-46ff-aba2-9bd7fdd6f16d/scratchpad/RESTORE.sh
-PY=/home/dushyant30suthar/Projects/exllamav3/venv/bin/python
+PY=/home/dushyant/Projects/exllamav3/venv/bin/python
 
 launch() {  # config, logname
-  cd /home/dushyant30suthar/Projects/tabbyAPI
+  cd /home/dushyant/Projects/tabbyAPI
   pkill -9 -f "main[.]py --config" 2>/dev/null; sleep 3
   nohup $PY main.py --config "$1" > "$OUT/$2" 2>&1 &
   local pid=$!
@@ -28,7 +28,7 @@ if launch config-dbg.yml tabby-layersplit-mtp.log; then
 fi
 
 # Phase B: TP + MTP
-cd /home/dushyant30suthar/Projects/tabbyAPI
+cd /home/dushyant/Projects/tabbyAPI
 sed 's/^  tensor_parallel: false$/  tensor_parallel: true/' config-dbg.yml > config-tp-mtp.yml
 if launch config-tp-mtp.yml tabby-tp-mtp.log; then
   cd "$OUT"

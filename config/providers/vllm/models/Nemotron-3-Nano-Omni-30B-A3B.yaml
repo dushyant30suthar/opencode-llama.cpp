@@ -44,7 +44,7 @@
 # with `uv pip install` (this venv is uv-managed and has no pip module), pinning
 # vllm==0.26.0 so resolving them cannot upgrade a working engine.
 
-model: /home/dushyant30suthar/.lmstudio/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4
+model: /home/dushyant/.lmstudio/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4
 served-model-name: Nemotron-3-Nano-Omni-30B-A3B
 
 tensor-parallel-size: 2
@@ -73,7 +73,7 @@ tool-call-parser: qwen3_coder
 
 # This checkpoint does NOT ship nano_v3_reasoning_parser.py; borrowed from the
 # text-only Nemotron, same parser and same family.
-reasoning-parser-plugin: /home/dushyant30suthar/.lmstudio/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4/nano_v3_reasoning_parser.py
+reasoning-parser-plugin: /home/dushyant/.lmstudio/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4/nano_v3_reasoning_parser.py
 reasoning-parser: nano_v3
 media-io-kwargs: {"video": {"fps": 2, "num_frames": 64}}
 video-pruning-rate: 0.7

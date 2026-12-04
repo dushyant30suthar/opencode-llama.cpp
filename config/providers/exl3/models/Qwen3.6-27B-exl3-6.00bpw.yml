@@ -52,7 +52,7 @@ logging:
   log_requests: false
 
 model:
-  model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  model_dir: /home/dushyant/.lmstudio/models/turboderp
   model_name: Qwen3.6-27B-exl3-6.00bpw
 
   cache_size: 163840
@@ -72,7 +72,7 @@ model:
 
 draft_model:
   draft_mode: mtp
-  draft_model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  draft_model_dir: /home/dushyant/.lmstudio/models/turboderp
   # verified present in this build: 39 mtp.* tensors, same count as 5.00bpw.
   # (Third-party 6.00/8.00bpw uploads exist that STRIP the MTP head — check the
   # weight index before trusting one. Losing MTP costs ~2x decode.)

@@ -44,7 +44,7 @@ logging:
   log_requests: false
 
 model:
-  model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  model_dir: /home/dushyant/.lmstudio/models/turboderp
   model_name: Qwen3.6-27B-exl3-6.00bpw
 
   cache_size: 131072
@@ -67,7 +67,7 @@ draft_model:
   # into the weights. They are alternatives, never both. DFlash is then
   # auto-detected — generator.py:255 reads caps["dflash_draft"] off the drafter.
   draft_mode: model
-  draft_model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  draft_model_dir: /home/dushyant/.lmstudio/models/turboderp
   draft_model_name: Qwen3.6-27B-DFlash-exl3-6.00bpw
   draft_cache_mode: FP16
   # 2026-08-01: was unset, which was WRONG on two counts. Unset takes the

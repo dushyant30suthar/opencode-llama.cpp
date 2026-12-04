@@ -47,7 +47,7 @@
 # Reasoning is ON and must stay on - reasoning-parser qwen3, no enable_thinking
 # override. MTP does not change what the model thinks, only how fast it arrives.
 
-model: /home/dushyant30suthar/.lmstudio/models/nvidia/Qwen3.6-27B-NVFP4
+model: /home/dushyant/.lmstudio/models/nvidia/Qwen3.6-27B-NVFP4
 served-model-name: Qwen3.6-27B-NVFP4-nvidia
 
 tensor-parallel-size: 2

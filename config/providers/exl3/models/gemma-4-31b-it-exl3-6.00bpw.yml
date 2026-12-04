@@ -29,7 +29,7 @@ logging:
   log_requests: false
 
 model:
-  model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  model_dir: /home/dushyant/.lmstudio/models/turboderp
   model_name: gemma-4-31b-it-exl3-6.00bpw
 
   # Stretched on 2x16GB with 27GB of 6bpw weights. The binding constraint is the

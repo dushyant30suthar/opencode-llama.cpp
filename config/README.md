@@ -72,7 +72,7 @@ and download `turboderp/Qwen3.6-27B-DFlash-exl3` at 6.00bpw into the
 
 ## Machine-specific
 
-Paths under `/home/dushyant30suthar/` and the model directory
+Paths under `/home/dushyant/` and the model directory
 `~/.lmstudio/models/turboderp` are this box's. GPU splits, cache sizes and
 `sysmem_recurrent_cache` are tuned to 31.86 GiB of VRAM and 31 GB of RAM — they
 are starting points elsewhere, not defaults.

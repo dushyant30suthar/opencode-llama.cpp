@@ -21,7 +21,7 @@
 #     pool 413,484 (old config) -> 469,178, concurrency 3.18x at 147,456
 # which is what makes parent+subagent fan-out comfortable on this model.
 
-model: /home/dushyant30suthar/.lmstudio/models/nvidia/Qwen3.6-35B-A3B-NVFP4
+model: /home/dushyant/.lmstudio/models/nvidia/Qwen3.6-35B-A3B-NVFP4
 served-model-name: Qwen3.6-35B-A3B-NVFP4
 
 tensor-parallel-size: 2

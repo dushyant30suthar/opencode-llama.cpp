@@ -46,7 +46,7 @@ logging:
   log_chat_completion_requests: false
 
 model:
-  model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  model_dir: /home/dushyant/.lmstudio/models/turboderp
   model_name: Qwen3.8-27B-exl3-6.00bpw
 
   cache_size: 147456
@@ -73,7 +73,7 @@ model:
 
 draft_model:
   draft_mode: mtp
-  draft_model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  draft_model_dir: /home/dushyant/.lmstudio/models/turboderp
   draft_model_name:
   draft_cache_mode: FP16
   draft_num_tokens: 4

@@ -32,7 +32,7 @@ logging:
   log_requests: false
 
 model:
-  model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  model_dir: /home/dushyant/.lmstudio/models/turboderp
   model_name: Qwen3.6-27B-exl3-5.00bpw
 
   cache_size: 311296
@@ -68,7 +68,7 @@ model:
 
 draft_model:
   draft_mode: mtp
-  draft_model_dir: /home/dushyant30suthar/.lmstudio/models/turboderp
+  draft_model_dir: /home/dushyant/.lmstudio/models/turboderp
   # blank on purpose: draft_mode mtp with no name uses the MTP head baked into
   # the weights (39 mtp.* tensors), NOT the separate 203 MB Qwen3.6-27B-MTP-exl3
   # module. Note /v1/model reports `draft: null` either way — that is NOT

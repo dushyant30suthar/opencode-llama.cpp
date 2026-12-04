@@ -93,7 +93,7 @@ min-p = 0
 # measured: 4070 t/s prefill, 146 t/s decode (102 @20k ctx)
 # NOTE f16 KV here, not q8_0 — draft-free speculative decoding (ngram-mod)
 # conflicts with a quantized KV cache.
-model = /home/dushyant30suthar/.lmstudio/models/poolside/Laguna-XS-2.1-GGUF/Laguna-XS-2.1-Q4_K_M.gguf
+model = /home/dushyant/.lmstudio/models/poolside/Laguna-XS-2.1-GGUF/Laguna-XS-2.1-Q4_K_M.gguf
 split-mode = layer
 ctx-size = 98304
 gpu-layers = 99
@@ -131,7 +131,7 @@ min-p = 0
 # it is CPU-compute-bound; prefill scales with ubatch and nothing else.
 # batch-size does nothing for throughput BUT CLAMPS ubatch — set both or -ub is
 # silently ignored (llama-context.cpp:264).
-model = /home/dushyant30suthar/.lmstudio/models/unsloth/Laguna-S-2.1-GGUF/Laguna-S-2.1-UD-Q2_K_XL.gguf
+model = /home/dushyant/.lmstudio/models/unsloth/Laguna-S-2.1-GGUF/Laguna-S-2.1-UD-Q2_K_XL.gguf
 override-tensor = blk\.(0|1|2|3|4|5|6|7|24|25|26|27|28|29|30|31)\.ffn_.*_exps\.=CPU
 split-mode = layer
 # K16 ceiling: 114688 loads with 619MiB free (thin), 131072 does not load at all.
@@ -153,7 +153,7 @@ min-p = 0
 
 [unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF]
 # verifier/cross-checker: different lab (Mistral), dense 24B, 256K native
-model = /home/dushyant30suthar/.lmstudio/models/unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF/Devstral-Small-2-24B-Instruct-2512-UD-Q4_K_XL.gguf
+model = /home/dushyant/.lmstudio/models/unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF/Devstral-Small-2-24B-Instruct-2512-UD-Q4_K_XL.gguf
 ctx-size = 131072
 gpu-layers = 99
 flash-attn = on
@@ -167,7 +167,7 @@ temp = 0.15
 [unsloth/MiniMax-M2.5-GGUF]
 # 230B-A10B MoE, 74GB: experts stay in RAM/NVMe (mmap), attention on GPU.
 # ~2-4 t/s is expected here, not a fault.
-model = /home/dushyant30suthar/.lmstudio/models/unsloth/MiniMax-M2.5-GGUF/MiniMax-M2.5-UD-IQ2_XXS-00001-of-00003.gguf
+model = /home/dushyant/.lmstudio/models/unsloth/MiniMax-M2.5-GGUF/MiniMax-M2.5-UD-IQ2_XXS-00001-of-00003.gguf
 cpu-moe = true
 ctx-size = 32768
 gpu-layers = 99

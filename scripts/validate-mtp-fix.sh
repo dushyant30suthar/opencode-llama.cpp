@@ -1,13 +1,13 @@
 #!/bin/bash
 # Validation gauntlet for the eos-beats-requeue fix. Assumes GPUs free.
-cd /home/dushyant30suthar/Projects/tabbyAPI
+cd /home/dushyant/Projects/tabbyAPI
 pkill -9 -f "main[.]py --config" 2>/dev/null; sleep 3
-nohup /home/dushyant30suthar/Projects/exllamav3/venv/bin/python main.py --config config-dbg.yml \
-  > /home/dushyant30suthar/Projects/opencode-localhost/tabby-dbg.log 2>&1 &
+nohup /home/dushyant/Projects/exllamav3/venv/bin/python main.py --config config-dbg.yml \
+  > /home/dushyant/Projects/opencode-localhost/tabby-dbg.log 2>&1 &
 TPID=$!; echo $TPID > /tmp/tabby.pid
 for i in $(seq 1 50); do
   curl -s --max-time 2 http://127.0.0.1:5000/health 2>/dev/null | grep -qi "healthy\|ok" && { echo HEALTHY; break; }
-  kill -0 $TPID 2>/dev/null || { echo DIED-AT-LOAD; tail -5 /home/dushyant30suthar/Projects/opencode-localhost/tabby-dbg.log; exit 1; }
+  kill -0 $TPID 2>/dev/null || { echo DIED-AT-LOAD; tail -5 /home/dushyant/Projects/opencode-localhost/tabby-dbg.log; exit 1; }
   sleep 5
 done
 

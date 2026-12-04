@@ -28,7 +28,7 @@
 # request-level chat-template kwargs, handled by vLLM's qwen3_5 template, so
 # nothing engine-level is needed for them.
 
-model: /home/dushyant30suthar/.lmstudio/models/unsloth/Qwen3.8-27B-NVFP4
+model: /home/dushyant/.lmstudio/models/unsloth/Qwen3.8-27B-NVFP4
 served-model-name: Qwen3.8-27B-NVFP4
 
 tensor-parallel-size: 2

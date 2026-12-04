@@ -16,7 +16,7 @@ node: {
   }
   node_options: {
       [type.googleapis.com / mediapipe.LLMCalculatorOptions]: {
-          models_path: "/home/dushyant30suthar/.lmstudio/models-ov/Qwen3.5-4B-int4-ov",
+          models_path: "/home/dushyant/.lmstudio/models-ov/Qwen3.5-4B-int4-ov",
           plugin_config: '{"KV_CACHE_PRECISION":"u8"}',
           enable_prefix_caching: true,
           cache_size: 4,

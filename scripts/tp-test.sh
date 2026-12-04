@@ -3,13 +3,13 @@
 # patched source (exllamav3/venv, master+fix) as fallback. MTP disabled in both.
 # Runs in a hard window; restores the production router at the end no matter what.
 set -u
-OUT=/home/dushyant30suthar/Projects/opencode-localhost
+OUT=/home/dushyant/Projects/opencode-localhost
 RESTORE=/tmp/claude-1000/-home-dushyant30suthar-Projects-opencode-localhost/af5f9353-9954-46ff-aba2-9bd7fdd6f16d/scratchpad/RESTORE.sh
 
 test_engine() {
   local name=$1 py=$2
   echo "=== ENGINE: $name ==="
-  cd /home/dushyant30suthar/Projects/tabbyAPI
+  cd /home/dushyant/Projects/tabbyAPI
   nohup "$py" main.py --config config-tp.yml > "$OUT/tabby-tp-$name.log" 2>&1 &
   local pid=$!
   for i in $(seq 1 50); do
@@ -37,11 +37,11 @@ for p in $(pgrep -x llama-server); do kill $p; done; sleep 4
 echo "window open; VRAM: $(nvidia-smi --query-gpu=memory.used --format=csv,noheader | tr '\n' ' ')"
 
 # truncated sweep for TP: patch sweepx depths via env? No — sweepx uses fixed DEPTHS; full list is fine (adds prefill time but complete data)
-if test_engine official /home/dushyant30suthar/Projects/tabbyAPI/venv/bin/python; then
+if test_engine official /home/dushyant/Projects/tabbyAPI/venv/bin/python; then
   echo "TP-VERDICT: official wheel works"
 else
   echo "official failed -> trying patched source build"
-  if test_engine patched /home/dushyant30suthar/Projects/exllamav3/venv/bin/python; then
+  if test_engine patched /home/dushyant/Projects/exllamav3/venv/bin/python; then
     echo "TP-VERDICT: patched source works (official failed)"
   else
     echo "TP-VERDICT: both failed"

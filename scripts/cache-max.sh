@@ -3,10 +3,10 @@
 # Acceptance test is a real 98k cold prefill (the thing that OOM'd at 360448),
 # not just a healthy /health — at-rest VRAM tells you nothing about the peak.
 set -u
-EX=/home/dushyant30suthar/Projects/exllamav3
-TB=/home/dushyant30suthar/Projects/tabbyAPI
-ST=/home/dushyant30suthar/.local/state/opencode/providers/exl3
-CFG=/home/dushyant30suthar/.config/opencode/providers/exl3/models/Qwen3.6-27B-exl3-5.00bpw.yml
+EX=/home/dushyant/Projects/exllamav3
+TB=/home/dushyant/Projects/tabbyAPI
+ST=/home/dushyant/.local/state/opencode/providers/exl3
+CFG=/home/dushyant/.config/opencode/providers/exl3/models/Qwen3.6-27B-exl3-5.00bpw.yml
 CORPUS=$(cd "$(dirname "$0")" && pwd)/corpus.txt
 
 for VAL in "$@"; do
@@ -19,7 +19,7 @@ for VAL in "$@"; do
   for i in $(seq 1 20); do ss -tln 2>/dev/null | grep -q ":5000 " || break; sleep 2; done
   sleep 2
   cd "$TB"
-  nohup "$EX/venv/bin/python" main.py --config /home/dushyant30suthar/.config/opencode/providers/exl3/models/Qwen3.6-27B-exl3-5.00bpw.yml > "$ST/server.log" 2>&1 &
+  nohup "$EX/venv/bin/python" main.py --config /home/dushyant/.config/opencode/providers/exl3/models/Qwen3.6-27B-exl3-5.00bpw.yml > "$ST/server.log" 2>&1 &
   echo $! > "$ST/server.pid"
   UP=0
   for i in $(seq 1 60); do
