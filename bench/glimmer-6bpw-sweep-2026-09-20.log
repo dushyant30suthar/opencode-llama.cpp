@@ -1,0 +1,16 @@
+--- 6bpw window 4 ---
+w4-warmup: 2026-09-20 11:52:31.001 | INFO     | #9 chat/completions: 50 tokens generated at 47.4 T/s · prompt 69 tokens, none cached, 69 new in 0.28 s · first token 0.28 s, total 1.34 s · draft 35/60 accepted (58%) · max_tokens reached
+w4-1: 2026-09-20 11:52:39.916 | INFO     | #27 chat/completions: 200 tokens generated at 43.3 T/s · prompt 69 tokens, none cached, 69 new in 0.28 s · first token 0.28 s, total 4.90 s · draft 132/205 accepted (64%) · max_tokens reached
+w4-2: 2026-09-20 11:52:48.667 | INFO     | #52 chat/completions: 200 tokens generated at 44.8 T/s · prompt 69 tokens, none cached, 69 new in 0.27 s · first token 0.27 s, total 4.74 s · draft 133/236 accepted (56%) · max_tokens reached
+w4-3: 2026-09-20 11:52:57.404 | INFO     | #77 chat/completions: 200 tokens generated at 44.9 T/s · prompt 69 tokens, none cached, 69 new in 0.26 s · first token 0.26 s, total 4.72 s · draft 133/248 accepted (54%) · max_tokens reached
+--- 6bpw window 5 ---
+w5-warmup: 2026-09-20 11:53:33.656 | INFO     | #11 chat/completions: 50 tokens generated at 53.9 T/s · prompt 69 tokens, none cached, 69 new in 0.28 s · first token 0.28 s, total 1.21 s · draft 37/65 accepted (57%) · max_tokens reached
+w5-1: 2026-09-20 11:53:42.638 | INFO     | #26 chat/completions: 200 tokens generated at 42.6 T/s · prompt 69 tokens, none cached, 69 new in 0.27 s · first token 0.27 s, total 4.96 s · draft 131/252 accepted (52%) · max_tokens reached
+w5-2: 2026-09-20 11:53:50.935 | INFO     | #51 chat/completions: 200 tokens generated at 49.8 T/s · prompt 69 tokens, none cached, 69 new in 0.27 s · first token 0.27 s, total 4.29 s · draft 140/243 accepted (58%) · max_tokens reached
+w5-3: 2026-09-20 11:53:59.719 | INFO     | #76 chat/completions: 200 tokens generated at 44.4 T/s · prompt 69 tokens, none cached, 69 new in 0.26 s · first token 0.26 s, total 4.76 s · draft 133/234 accepted (57%) · max_tokens reached
+--- 6bpw window 6 ---
+w6-warmup: 2026-09-20 11:54:35.912 | INFO     | #11 chat/completions: 50 tokens generated at 57.7 T/s · prompt 69 tokens, none cached, 69 new in 0.28 s · first token 0.28 s, total 1.15 s · draft 38/72 accepted (53%) · max_tokens reached
+w6-1: 2026-09-20 11:54:44.730 | INFO     | #26 chat/completions: 200 tokens generated at 44.2 T/s · prompt 69 tokens, none cached, 69 new in 0.27 s · first token 0.27 s, total 4.80 s · draft 136/240 accepted (57%) · max_tokens reached
+w6-2: 2026-09-20 11:54:53.421 | INFO     | #51 chat/completions: 200 tokens generated at 45.4 T/s · prompt 69 tokens, none cached, 69 new in 0.26 s · first token 0.26 s, total 4.67 s · draft 134/272 accepted (49%) · max_tokens reached
+w6-3: 2026-09-20 11:55:02.049 | INFO     | #76 chat/completions: 200 tokens generated at 46.0 T/s · prompt 69 tokens, none cached, 69 new in 0.27 s · first token 0.27 s, total 4.62 s · draft 135/231 accepted (58%) · max_tokens reached
+=== SWEEP6 DONE ===

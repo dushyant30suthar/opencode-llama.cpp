@@ -1,0 +1,10 @@
+11:58:28.405 INFO:     Model loaded in 15.2 s
+fp16-warmup: 2026-09-20 11:58:30.918 | INFO     | #7 chat/completions: 50 tokens generated at 54.8 T/s · prompt 69 tokens, none cached, 69 new in 0.27 s · first token 0.27 s, total 1.18 s · draft 36/56 accepted (64%) · max_tokens reached
+fp16-1: 2026-09-20 11:58:39.086 | INFO     | #20 chat/completions: 200 tokens generated at 51.2 T/s · prompt 69 tokens, none cached, 69 new in 0.24 s · first token 0.24 s, total 4.15 s · draft 135/207 accepted (65%) · max_tokens reached
+fp16-2: 2026-09-20 11:58:47.330 | INFO     | #45 chat/completions: 200 tokens generated at 50.1 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 4.22 s · draft 132/231 accepted (57%) · max_tokens reached
+fp16-3: 2026-09-20 11:58:56.377 | INFO     | #70 chat/completions: 200 tokens generated at 41.7 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 5.03 s · draft 118/262 accepted (45%) · max_tokens reached
+fp16-4: 2026-09-20 11:59:04.676 | INFO     | #95 chat/completions: 200 tokens generated at 49.4 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 4.28 s · draft 131/231 accepted (57%) · max_tokens reached
+fp16-5: 2026-09-20 11:59:13.393 | INFO     | #120 chat/completions: 200 tokens generated at 44.8 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 4.70 s · draft 124/277 accepted (45%) · max_tokens reached
+fp16 prefill probe:
+fp16-long: 2026-09-20 11:59:23.416 | INFO     | #145 chat/completions: 300 tokens generated at 52.4 T/s · prompt 83 tokens, none cached, 83 new in 0.28 s · first token 0.28 s, total 6.01 s · draft 203/332 accepted (61%) · max_tokens reached
+=== FP16 DONE ===

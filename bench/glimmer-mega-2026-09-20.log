@@ -1,0 +1,34 @@
+===== P1 draft sweep 5bpw@131k =====
+--- window 4 ---
+11:33:17.749 INFO:     Model loaded in 15.3 s
+w4-warmup: 2026-09-20 11:33:20.192 | INFO     | #3 chat/completions: 50 tokens generated at 54.5 T/s · prompt 69 tokens, none cached, 69 new in 0.25 s · first token 0.25 s, total 1.17 s · draft 36/56 accepted (64%) · max_tokens reached
+w4-rep1: 2026-09-20 11:33:28.298 | INFO     | #16 chat/completions: 200 tokens generated at 41.2 T/s · prompt 69 tokens, none cached, 69 new in 0.24 s · first token 0.24 s, total 5.09 s · draft 119/209 accepted (57%) · max_tokens reached
+w4-rep2: 2026-09-20 11:33:37.630 | INFO     | #45 chat/completions: 200 tokens generated at 49.0 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 4.31 s · draft 131/208 accepted (63%) · max_tokens reached
+w4-rep3: 2026-09-20 11:33:46.776 | INFO     | #72 chat/completions: 200 tokens generated at 51.4 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 4.13 s · draft 134/228 accepted (59%) · max_tokens reached
+--- window 5 ---
+11:34:24.561 INFO:     Model loaded in 15.3 s
+w5-warmup: 2026-09-20 11:34:27.061 | INFO     | #5 chat/completions: 50 tokens generated at 51.4 T/s · prompt 69 tokens, none cached, 69 new in 0.26 s · first token 0.26 s, total 1.23 s · draft 35/75 accepted (47%) · max_tokens reached
+w5-rep1: 2026-09-20 11:34:34.606 | INFO     | #18 chat/completions: 200 tokens generated at 46.6 T/s · prompt 69 tokens, none cached, 69 new in 0.24 s · first token 0.24 s, total 4.53 s · draft 129/239 accepted (54%) · max_tokens reached
+w5-rep2: 2026-09-20 11:34:43.581 | INFO     | #45 chat/completions: 200 tokens generated at 53.7 T/s · prompt 69 tokens, none cached, 69 new in 0.24 s · first token 0.24 s, total 3.96 s · draft 137/229 accepted (60%) · max_tokens reached
+w5-rep3: 2026-09-20 11:34:52.728 | INFO     | #70 chat/completions: 200 tokens generated at 51.3 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 4.13 s · draft 134/250 accepted (54%) · max_tokens reached
+--- window 6 ---
+11:35:30.358 INFO:     Model loaded in 15.2 s
+w6-warmup: 2026-09-20 11:35:32.898 | INFO     | #7 chat/completions: 50 tokens generated at 58.1 T/s · prompt 69 tokens, none cached, 69 new in 0.25 s · first token 0.25 s, total 1.11 s · draft 37/78 accepted (47%) · max_tokens reached
+w6-rep1: 2026-09-20 11:35:40.816 | INFO     | #20 chat/completions: 200 tokens generated at 42.9 T/s · prompt 69 tokens, none cached, 69 new in 0.24 s · first token 0.24 s, total 4.90 s · draft 123/275 accepted (45%) · max_tokens reached
+w6-rep2: 2026-09-20 11:35:50.084 | INFO     | #49 chat/completions: 200 tokens generated at 49.8 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 4.25 s · draft 132/240 accepted (55%) · max_tokens reached
+w6-rep3: 2026-09-20 11:35:59.043 | INFO     | #76 chat/completions: 200 tokens generated at 54.0 T/s · prompt 69 tokens, none cached, 69 new in 0.23 s · first token 0.23 s, total 3.94 s · draft 137/231 accepted (59%) · max_tokens reached
+===== P2 FP16 main-cache 5bpw@131k =====
+11:36:36.741 INFO:     Model loaded in 15.2 s
+fp16-warmup: 2026-09-20 11:36:40.846 | INFO     | #5 chat/completions: 50 tokens generated at 29.6 T/s · prompt 69 tokens, none cached, 69 new in 1.05 s · first token 1.05 s, total 2.74 s · draft 33/68 accepted (49%) · max_tokens reached
+fp16-rep1: 2026-09-20 11:36:51.602 | INFO     | #18 chat/completions: 200 tokens generated at 29.8 T/s · prompt 69 tokens, none cached, 69 new in 1.04 s · first token 1.04 s, total 7.74 s · draft 126/212 accepted (59%) · max_tokens reached
+fp16-rep2: 2026-09-20 11:36:59.062 | INFO     | #49 chat/completions: 200 tokens generated at 47.5 T/s · prompt 69 tokens, none cached, 69 new in 0.24 s · first token 0.24 s, total 4.45 s · draft 129/190 accepted (68%) · max_tokens reached
+===== P3 deep 5-vs-6 =====
+deep5-warmup: 2026-09-20 11:37:37.343 | INFO     | #5 chat/completions: 50 tokens generated at 51.4 T/s · prompt 69 tokens, none cached, 69 new in 0.25 s · first token 0.25 s, total 1.22 s · draft 35/60 accepted (58%) · max_tokens reached
+deep5-90k: 2026-09-20 11:37:37.343 | INFO     | #5 chat/completions: 50 tokens generated at 51.4 T/s · prompt 69 tokens, none cached, 69 new in 0.25 s · first token 0.25 s, total 1.22 s · draft 35/60 accepted (58%) · max_tokens reached
+deep6-warmup: 2026-09-20 11:38:23.635 | INFO     | #11 chat/completions: 50 tokens generated at 53.6 T/s · prompt 69 tokens, none cached, 69 new in 0.28 s · first token 0.28 s, total 1.21 s · draft 37/52 accepted (71%) · max_tokens reached
+deep6-90k: 2026-09-20 11:38:23.635 | INFO     | #11 chat/completions: 50 tokens generated at 53.6 T/s · prompt 69 tokens, none cached, 69 new in 0.28 s · first token 0.28 s, total 1.21 s · draft 37/52 accepted (71%) · max_tokens reached
+=== MEGA DONE 11:38:37 ===
+5.00bpw-warmup: 2026-09-20 11:39:24.682 | INFO     | #7 chat/completions: 50 tokens generated at 46.0 T/s · prompt 69 tokens, none cached, 69 new in 0.25 s · first token 0.25 s, total 1.34 s · draft 33/68 accepted (49%) · max_tokens reached
+5.00bpw-deep65k: 2026-09-20 11:40:39.871 | INFO     | #20 chat/completions: 200 tokens generated at 35.4 T/s · prompt 57,466 tokens, none cached, 57,466 new in 66.4 s (866 T/s) · first token 66.4 s, total 72.0 s · draft 126/243 accepted (52%) · max_tokens reached
+6.00bpw-warmup: 2026-09-20 11:41:23.135 | INFO     | #11 chat/completions: 50 tokens generated at 54.0 T/s · prompt 69 tokens, none cached, 69 new in 0.28 s · first token 0.28 s, total 1.21 s · draft 37/52 accepted (71%) · max_tokens reached
+6.00bpw-deep65k: 2026-09-20 11:42:39.496 | INFO     | #24 chat/completions: 200 tokens generated at 33.0 T/s · prompt 57,466 tokens, none cached, 57,466 new in 67.1 s (856 T/s) · first token 67.1 s, total 73.2 s · draft 126/207 accepted (61%) · max_tokens reached

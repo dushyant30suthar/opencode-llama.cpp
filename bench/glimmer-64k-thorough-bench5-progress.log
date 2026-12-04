@@ -1,0 +1,10 @@
+=== WINDOW 5 THOROUGH started 10:45:27 ===
+10:45:46.509 INFO:     Model loaded in 15.4 s
+--- warmup (discarded) ---
+warmup: 2026-09-20 10:45:52.434 | INFO     | #5 chat/completions: 200 tokens generated at 45.4 T/s · prompt 87 tokens, none cached, 87 new in 0.30 s · first token 0.30 s, total 4.71 s · draft 129/232 accepted (56%) · max_tokens reached
+rep 1: 2026-09-20 10:45:58.750 | INFO     | #18 chat/completions: 200 tokens generated at 49.8 T/s · prompt 87 tokens, none cached, 87 new in 0.28 s · first token 0.28 s, total 4.30 s · draft 132/254 accepted (52%) · max_tokens reached
+rep 2: 2026-09-20 10:46:07.881 | INFO     | #35 chat/completions: 200 tokens generated at 52.1 T/s · prompt 87 tokens, none cached, 87 new in 0.28 s · first token 0.28 s, total 4.12 s · draft 135/234 accepted (58%) · max_tokens reached
+rep 3: 2026-09-20 10:46:17.138 | INFO     | #52 chat/completions: 200 tokens generated at 50.5 T/s · prompt 87 tokens, none cached, 87 new in 0.28 s · first token 0.28 s, total 4.24 s · draft 133/265 accepted (50%) · max_tokens reached
+rep 4: 2026-09-20 10:46:26.779 | INFO     | #73 chat/completions: 200 tokens generated at 46.0 T/s · prompt 87 tokens, none cached, 87 new in 0.28 s · first token 0.28 s, total 4.63 s · draft 126/251 accepted (50%) · max_tokens reached
+rep 5: 2026-09-20 10:46:35.982 | INFO     | #90 chat/completions: 200 tokens generated at 51.2 T/s · prompt 87 tokens, none cached, 87 new in 0.28 s · first token 0.28 s, total 4.19 s · draft 134/239 accepted (56%) · max_tokens reached
+=== BENCH5 DONE ===
