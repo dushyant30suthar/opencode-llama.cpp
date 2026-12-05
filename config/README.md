@@ -31,6 +31,10 @@ config/
         Qwen3.5-4B-int4-ov.graph.pbtxt   OVMS graph: GPU, VLM, cache tuning
     comfyui/
       server.ini                     ComfyUI v0.46.2 (branch h3-v0.46.2), args + why
+    strata/
+      server.ini                     python, strata-dir (official Niko1221/Strata), host/port
+      models/                        one Strata engine config per model (the one canonical model)
+        Qwen4-35B-A3B-Strata-1M.json            1M ctx, int8 KV in RAM (--kv-resident 32768), --prefill 8192
 ```
 
 ## Reading order
